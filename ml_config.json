@@ -1,0 +1,18 @@
+{
+  "feature_columns": [
+    "size",
+    "src_port",
+    "dst_port",
+    "protocol_encoded",
+    "is_suspicious_port"
+  ],
+  "outcome_mapping": {
+    "0": "normal",
+    "1": "attack"
+  },
+  "protocol_classes": [
+    "ICMP",
+    "TCP",
+    "UDP"
+  ]
+}
